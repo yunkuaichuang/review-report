@@ -49,3 +49,7 @@ git clone https://github.com/yunkuaichuang/review-report.git
 ## 许可证
 
 Apache-2.0 — 见 [LICENSE](LICENSE)。
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=review-report).
